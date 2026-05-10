@@ -21,6 +21,14 @@ A sweet, aesthetic, and interactive virtual Mother's Day card featuring soft pin
 * **Google Fonts** - *Cherry Bomb One* and *Quicksand*.
 
 ---
+📸 Preview
+Page 1: A warm greeting with floating hearts and cute corner bears.
+<img width="1600" height="727" alt="WhatsApp Image 2026-05-10 at 10 11 17 PM" src="https://github.com/user-attachments/assets/2ed9f1d0-89a7-4ba0-a2d6-12fbd0d38237" />
+
+
+Page 2: A "Virtual Hug" reveal featuring a red rose and a heartfelt thank-you note.
+<img width="1600" height="727" alt="WhatsApp Image 2026-05-10 at 10 10 28 PM" src="https://github.com/user-attachments/assets/886c18f7-2dc5-44b5-a7a5-6a3857fa2f7e" />
+
 
 ## 🚀 How to Use
 
